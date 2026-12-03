@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.venv/
+venv/
+
+# secrets
+.env
+.streamlit/secrets.toml
+
+# saved runs are reproducible output, not source
+runs/*.json

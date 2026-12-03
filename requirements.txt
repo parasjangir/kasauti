@@ -1,0 +1,10 @@
+# Kasauti runs its offline agents with nothing but the standard library.
+# These are only for the dashboard and the optional live-model agent.
+streamlit>=1.40
+pandas>=2.2
+
+# Optional — adds hosted models to the leaderboard when GROQ_API_KEY is set.
+groq>=0.11
+
+# Dev
+pytest>=8.0
