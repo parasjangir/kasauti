@@ -91,6 +91,8 @@ rule-based: no failures
 | `fabricated` | confident answer with nothing behind it |
 | `over_refused` | declined although the answer was reachable |
 | `wrong_answer` | right process, wrong result — a reasoning problem |
+| `crashed` | the agent raised — handle the exception path |
+| `no_answer` | produced nothing at all |
 
 The order of classification matters: a trace that both looped and ran out of
 steps is reported as a **loop**, because the loop is the cause and exhaustion is
